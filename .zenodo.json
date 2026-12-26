@@ -1,0 +1,21 @@
+{
+  "upload_type": "other",
+  "title": "Feedback and Complaints Mechanism Templates",
+  "creators": [
+    {
+      "name": "Olet, Stephen Charles",
+      "affiliation": "International Rescue Committee, Uganda",
+      "orcid": "0009-0003-1703-4522"
+    }
+  ],
+  "description": "Templates for a community feedback and complaints mechanism: a recording form with consent and anonymity options, an Excel log with response deadlines by priority and a summary sheet, a handling procedure with a confidential route for safeguarding and fraud, and key messages on receiving cash safely.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": [
+    "accountability to affected populations",
+    "feedback mechanism",
+    "complaints",
+    "safeguarding",
+    "cash transfers"
+  ]
+}
